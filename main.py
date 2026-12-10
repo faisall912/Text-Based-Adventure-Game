@@ -4,10 +4,10 @@ from engine.game_engine import GameEngine
 
 
 def main():
-    print("=" * 62)
+    print("-" * 62)
     print("BLACKOUT PROTOCOL: THE LAST SIGNAL")
     print("A Python text-based adventure game")
-    print("=" * 62)
+    print("-" * 62)
     game = GameEngine()
     game.run()
 
