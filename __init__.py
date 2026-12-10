@@ -1,1 +1,1 @@
-"""Story content and non-player characters."""
+"""Core game engine package."""
