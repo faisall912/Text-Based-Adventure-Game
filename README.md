@@ -110,31 +110,3 @@ Text-Based-Adventure-Game/
 
 
 
-```
-
-## Automated tests
-
-Run the included standard-library test suite from the project folder:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-The tests cover state restoration, inventory effects, valid and modified save files, safe input re-prompting, and the three route-specific endings.
-
-## Manual test checklist
-
-- [ ] Start the game and choose each of the three initial routes.
-- [ ] Enter invalid letters and numbers at menus; confirm the game does not crash.
-- [ ] Solve the terminal challenge and obtain the access card from Mara.
-- [ ] Use the access card and enter the Server Vault.
-- [ ] Talk to Leo, solve the power-routing challenge, and restore power.
-- [ ] Talk to Dr. Imani and use the medical kit.
-- [ ] Talk to Unit-7 after unlocking the vault and restoring power; obtain the drive.
-- [ ] Broadcast evidence and confirm the **Truth Released** ending.
-- [ ] Save, quit, restart, and load a valid save.
-- [ ] Edit `savegame.json` manually and confirm that loading rejects the modified save.
-- [ ] Try the quiet escape and containment endings.
-- [ ] Confirm that inventory, visited locations, and story flags are retained after loading.
-
-
